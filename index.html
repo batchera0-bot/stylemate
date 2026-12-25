@@ -1,1 +1,181 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StyleMate | Your Style. Your Rules.</title>
+<style>
+:root {
+  --bg: #11110f;
+  --card: #1d1c19;
+  --beige: #d8c5a3;
+  --gold: #b89a69;
+  --text: #f5f0e7;
+  --muted: #aaa49a;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 7%;
+  border-bottom: 1px solid #34312a;
+}
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: var(--beige);
+}
+nav { display: flex; gap: 25px; }
+nav a {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 14px;
+}
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  align-items: center;
+  padding: 55px 7%;
+}
+.hero h1 {
+  font-size: clamp(34px, 5vw, 58px);
+  line-height: 1.35;
+  margin: 15px 0;
+}
+.hero h1 span { color: var(--beige); }
+.hero p {
+  color: var(--muted);
+  line-height: 1.9;
+  font-size: 16px;
+}
+.hero img {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+.eyebrow {
+  color: var(--gold);
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+.btn {
+  display: inline-block;
+  background: var(--beige);
+  color: #171510;
+  border: 0;
+  padding: 15px 25px;
+  border-radius: 3px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+}
+.section { padding: 30px 7% 65px; }
+.section h2 { font-size: 27px; }
+.section-desc { color: var(--muted); }
+.categories {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 25px;
+}
+.category {
+  background: var(--card);
+  border: 1px solid #37332b;
+  padding: 25px;
+  text-align: center;
+  border-radius: 5px;
+}
+.category h3 { color: var(--beige); }
+.category p { color: var(--muted); font-size: 14px; }
+footer {
+  padding: 30px 7%;
+  border-top: 1px solid #34312a;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+@media(max-width:650px) {
+  header { padding: 18px 5%; }
+  nav { gap: 12px; }
+  nav a { font-size: 12px; }
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 35px 5%;
+  }
+  .hero img { height: 350px; }
+  .section { padding: 25px 5% 45px; }
+  .categories { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">StyleMate.</div>
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#wardrobe">خزانتي</a>
+    <a href="#stores">المتاجر</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div>
+    <div class="eyebrow">YOUR STYLE. YOUR RULES.</div>
+    <h1>أناقتك تبدأ من <span>اختياراتك.</span></h1>
+    <p>
+      اكتشف أسلوبك، نظم خزانة ملابسك،
+      ودع StyleMate يساعدك في تنسيق إطلالات
+      تناسب شخصيتك وكل مناسبة.
+    </p>
+    <button class="btn" onclick="alert('قريباً: المنسق الذكي')">
+      ابدأ تنسيق إطلالتك
+    </button>
+  </div>
+  <img
+    src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=1000"
+    alt="رجل بإطلالة أنيقة"
+  >
+</section>
+
+<section class="section" id="wardrobe">
+  <div class="eyebrow">DISCOVER YOUR STYLE</div>
+  <h2>عالمك في StyleMate</h2>
+  <p class="section-desc">كل ما تحتاجه لتطوير أسلوبك في مكان واحد.</p>
+
+  <div class="categories">
+    <div class="category">
+      <h3>خزانتي الذكية</h3>
+      <p>نظم ملابسك واكتشف طرقاً جديدة لتنسيقها.</p>
+    </div>
+    <div class="category">
+      <h3>المنسق الذكي</h3>
+      <p>ثلاث إطلالات مقترحة تناسب ذوقك ومناسبتك.</p>
+    </div>
+    <div class="category" id="stores">
+      <h3>اكتشف المتاجر</h3>
+      <p>اعثر على القطع التي تكمل خزانة ملابسك.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  StyleMate © 2026 — Your Style. Your Rules.
+</footer>
+
+</body>
+</html>
+
